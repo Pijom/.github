@@ -14,7 +14,7 @@
 
 ## What is Pijom?
 
-Pijom brings the books of the Coptic Orthodox Church into one simple, beautiful app, available in Arabic and English.
+Pijom brings the books of the Coptic Orthodox Church into one simple, beautiful app, available in Arabic, English and French.
 
 | Book | | Status |
 |---|---|---|
@@ -29,7 +29,7 @@ Pijom is built as a service to the Church. It is free, has no ads, and earns not
 
 ## نبذة
 
-بيجوم تطبيق بيجمع كتب الكنيسة القبطية الأرثوذكسية في مكان واحد، بشكل بسيط وجميل، بالعربي والإنجليزي.
+بيجوم تطبيق بيجمع كتب الكنيسة القبطية الأرثوذكسية في مكان واحد، بشكل بسيط وجميل، بالعربي والإنجليزي والفرنساوي.
 التطبيق مجاني، من غير إعلانات، ومعمول خدمةً للكنيسة.
 
 ---
